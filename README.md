@@ -5,6 +5,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/nadimsheikhofficial67-png/N-Keyboard/releases/latest">
+    <img src="https://img.shields.io/badge/Download-Latest%20APK%20(v1.0.0)-007AFF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK">
+  </a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+">
   <img src="https://img.shields.io/badge/UI-Jetpack%20Compose%20%26%20Material%203-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
   <img src="https://img.shields.io/badge/Languages-100%2B%20Global%20Scripts-FF6F00?style=for-the-badge" alt="100+ Languages">
@@ -29,10 +35,11 @@
 11. [Installation Guide](#installation-guide)
 12. [Updating via GitHub Releases](#updating-via-github-releases)
 13. [Quick Configuration Tips](#quick-configuration-tips)
-14. [System Requirements](#system-requirements)
-15. [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
-16. [Roadmap](#roadmap)
-17. [Author & Community](#author--community)
+14. [How It Was Built — Architecture & Open-Source Tech Stack](#how-it-was-built--architecture--open-source-tech-stack)
+15. [System Requirements](#system-requirements)
+16. [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
+17. [Roadmap](#roadmap)
+18. [Author & Community](#author--community)
 
 ---
 
@@ -209,6 +216,35 @@ N Keyboard includes a built-in, cryptographically verified GitHub Releases updat
 - **Switch App Icon:** Go to **Settings → About → App Icon** to toggle between **Apple Dark** and **Apple Light**.
 - **Enable Liquid Glass:** Select the **Liquid Glass** theme under **Settings → Themes** (Android 12+ recommended for live window blur).
 - **Backup Your Setup:** Visit **Settings → About → Backup** to save a complete snapshot of your themes, layouts, and dictionary.
+
+---
+
+## How It Was Built — Architecture & Open-Source Tech Stack
+
+**N Keyboard** is engineered using a modern, high-performance Android stack combining native Kotlin, declarative UI, GPU-accelerated rendering, and battle-tested open-source components:
+
+### Core Language & UI Framework
+- **Kotlin (JVM 17):** 100% modern Kotlin architecture with structured concurrency (`kotlinx.coroutines`) for zero-jank background dictionary lookups, swipe decoding, and non-blocking I/O.
+- **Jetpack Compose & Material 3 Expressive:** Fully declarative keyboard canvas, dynamic spring animations, Material You wallpaper color extraction, and adaptive theming built on Compose BOM & Material 3 Expressive APIs.
+- **Android `InputMethodService` (IME) Engine:** Deep integration with Android's native `InputConnection`, inline autofill suggestions (`androidx.autofill`), hardware/software cursor control, and multi-window insets (`WindowInsetsCompat`).
+
+### Native & Scripting Performance Layer
+- **Android NDK (C/JNI) + QuickJS:** Lightweight native C runtime compiled for `arm64-v8a`, `armeabi-v7a`, `x86_64`, and `x86` to execute sandboxed keyboard plugins and custom UI mods at near-native speed.
+- **Mozilla Rhino Engine:** Pure-Java JavaScript execution fallback for portable scriptable plugins and layout extensions.
+- **OpenGL / Graphics Layer Effects:** Hardware-accelerated backdrop blur (Android 12+ Window Blur), glassmorphism effects, and smooth gesture trails.
+
+### Open-Source Libraries & Assets
+- **Coil & Coil-GIF:** Fast, memory-efficient image and animated GIF loading for custom keyboard backgrounds and GIF search.
+- **AndroidX Core, Lifecycle, Activity-Compose & ProfileInstaller:** Baseline profiles for instant cold-start keyboard rendering and smooth scrolling.
+- **Open Emoji Packs:** Bundled support for open-source emoji sets including **Noto Color Emoji**, **Twemoji**, **OpenMoji**, and **Blobmoji**.
+- **Open Frequency Dictionaries:** Compatible with open-source multilingual word-frequency lists (FrequencyWords) for fast offline prediction across 100+ languages.
+- **Optional AI Integrations:** Modular client support for on-device **ML Kit GenAI Proofreading** and user-supplied API keys (OpenAI-compatible & Anthropic SDKs).
+- **Cryptographic Release Verification:** Built-in GitHub Releases updater verifies APK package signatures and SHA-256 digests before handing off to Android's system package installer.
+
+### How the Adaptive Layout System Works
+1. **Dynamic Height Budgeting:** Every language layout is measured against a standardized vertical budget so 5-row and 6-row international scripts automatically scale key height, row spacing, and typography proportionally — keeping the keyboard sleek and consistent across all screens and themes.
+2. **Contextual Key Transformation:** The input engine inspects characters immediately preceding the cursor in real time, enabling smart contextual rows, RTL bracket mirroring, and instant dead-key/diacritic variants without breaking swipe typing or undo history.
+3. **Zero-Bloat R8 Optimization:** Release builds are minified and resource-shrunk with **R8** and bundled with **Baseline Profiles** for minimal APK size and instant launch latency.
 
 ---
 
