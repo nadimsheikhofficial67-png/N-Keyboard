@@ -20,6 +20,22 @@
 
 ---
 
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshots/01-keyboard-home.jpg" width="220" alt="N Keyboard Live Layout" />
+  <img src="screenshots/02-themes-gallery.jpg" width="220" alt="Themes Gallery" />
+  <img src="screenshots/03-fonts-customization.jpg" width="220" alt="Font Customization" />
+  <img src="screenshots/04-languages.jpg" width="220" alt="Languages Manager" />
+</p>
+<p align="center">
+  <img src="screenshots/05-emoji-panel.jpg" width="220" alt="Emoji Panel" />
+  <img src="screenshots/06-emoji-icons-settings.jpg" width="220" alt="Emoji and Icons Settings" />
+  <img src="screenshots/07-emoji-typing.jpg" width="220" alt="Emoji Picker in Action" />
+</p>
+
+---
+
 ## Table of Contents
 
 1. [Overview](#overview)
