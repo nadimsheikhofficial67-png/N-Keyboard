@@ -59,7 +59,8 @@
 15. [System Requirements](#system-requirements)
 16. [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
 17. [Roadmap](#roadmap)
-18. [Author & Community](#author--community)
+18. [Credits & Acknowledgments](#credits--acknowledgments)
+19. [Author & Community](#author--community)
 
 ---
 
@@ -302,6 +303,15 @@ Open an issue on the [GitHub Issues](https://github.com/nadimsheikhofficial67-pn
 - Additional expressive theme presets and adaptive glass effects.
 - Enhanced tablet split-layout ergonomics and hardware keyboard shortcuts.
 - Community-driven feature refinements based on GitHub Issues and Discussions.
+
+---
+
+## Credits & Acknowledgments
+
+**N Keyboard** is an independent, upgraded fork built upon the open-source foundation of **[Expressive Keyboard](https://github.com/kotlalipopus/Expressive-Keyboard)**.
+
+- **Original Project:** [Expressive Keyboard](https://github.com/kotlalipopus/Expressive-Keyboard) by **kotlalipopus** (and contributors) — licensed under the [MIT License](LICENSE).
+- Huge thanks to the upstream creators for building the original Jetpack Compose / Material 3 Expressive keyboard engine that made **N Keyboard** possible.
 
 ---
 
