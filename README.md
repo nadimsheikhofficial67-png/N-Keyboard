@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="screenshots/icon.png" width="120" alt="N Keyboard Icon" />
+</p>
+
 # N Keyboard
 
 <p align="center">
